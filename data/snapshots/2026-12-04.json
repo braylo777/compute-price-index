@@ -1,0 +1,134 @@
+{
+ "observedAt": "2026-12-04T20:49:07.200Z",
+ "errors": [],
+ "quoteCount": 51,
+ "rows": [
+  {
+   "sku": "B200",
+   "index": 7.9624,
+   "p25": 7.1216,
+   "p75": 9.0869,
+   "n": 4,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 8.4398,
+    "runpod": 7.485
+   }
+  },
+  {
+   "sku": "H200",
+   "index": 4.1485,
+   "p25": 3.74,
+   "p75": 4.7781,
+   "n": 8,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 4.6069,
+    "runpod": 3.69
+   }
+  },
+  {
+   "sku": "H100 NVL",
+   "index": 3.1328,
+   "p25": 2.89,
+   "p75": 3.2828,
+   "n": 3,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 3.3756,
+    "runpod": 2.89
+   }
+  },
+  {
+   "sku": "H100",
+   "index": 2.79,
+   "p25": 2.515,
+   "p75": 3.265,
+   "n": 4,
+   "dropped": 0,
+   "sources": {
+    "runpod": 2.79
+   }
+  },
+  {
+   "sku": "A100 80GB",
+   "index": 1.74,
+   "p25": 1.34,
+   "p75": 2.115,
+   "n": 4,
+   "dropped": 0,
+   "sources": {
+    "runpod": 1.74
+   }
+  },
+  {
+   "sku": "MI300X",
+   "index": 1.445,
+   "p25": 0.9725,
+   "p75": 1.9175,
+   "n": 2,
+   "dropped": 0,
+   "sources": {
+    "runpod": 1.445
+   }
+  },
+  {
+   "sku": "L40S",
+   "index": 0.94,
+   "p25": 0.865,
+   "p75": 1.015,
+   "n": 2,
+   "dropped": 0,
+   "sources": {
+    "runpod": 0.94
+   }
+  },
+  {
+   "sku": "RTX 5090",
+   "index": 0.8538,
+   "p25": 0.5926,
+   "p75": 0.7337,
+   "n": 9,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 0.6676,
+    "runpod": 1.04
+   }
+  },
+  {
+   "sku": "A100 40GB",
+   "index": 0.8157,
+   "p25": 0.6313,
+   "p75": 0.8195,
+   "n": 3,
+   "dropped": 1,
+   "sources": {
+    "vast.ai": 0.6313,
+    "runpod": 1
+   }
+  },
+  {
+   "sku": "RTX 4090",
+   "index": 0.5353,
+   "p25": 0.4163,
+   "p75": 0.6037,
+   "n": 9,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 0.4556,
+    "runpod": 0.615
+   }
+  },
+  {
+   "sku": "RTX A6000",
+   "index": 0.51,
+   "p25": 0.42,
+   "p75": 0.6,
+   "n": 2,
+   "dropped": 0,
+   "sources": {
+    "runpod": 0.51
+   }
+  }
+ ]
+}
