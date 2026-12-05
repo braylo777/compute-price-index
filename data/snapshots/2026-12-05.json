@@ -1,0 +1,134 @@
+{
+ "observedAt": "2026-12-05T20:28:11.289Z",
+ "errors": [],
+ "quoteCount": 50,
+ "rows": [
+  {
+   "sku": "B200",
+   "index": 7.485,
+   "p25": 6.7325,
+   "p75": 8.2375,
+   "n": 2,
+   "dropped": 0,
+   "sources": {
+    "runpod": 7.485
+   }
+  },
+  {
+   "sku": "H200",
+   "index": 4.1643,
+   "p25": 4.1475,
+   "p75": 4.7517,
+   "n": 12,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 4.6385,
+    "runpod": 3.69
+   }
+  },
+  {
+   "sku": "H100 NVL",
+   "index": 3.1802,
+   "p25": 3.19,
+   "p75": 3.4703,
+   "n": 5,
+   "dropped": 1,
+   "sources": {
+    "vast.ai": 3.4703,
+    "runpod": 2.89
+   }
+  },
+  {
+   "sku": "H100",
+   "index": 2.79,
+   "p25": 2.515,
+   "p75": 3.265,
+   "n": 4,
+   "dropped": 0,
+   "sources": {
+    "runpod": 2.79
+   }
+  },
+  {
+   "sku": "MI300X",
+   "index": 1.445,
+   "p25": 0.9725,
+   "p75": 1.9175,
+   "n": 2,
+   "dropped": 0,
+   "sources": {
+    "runpod": 1.445
+   }
+  },
+  {
+   "sku": "A100 80GB",
+   "index": 1.3045,
+   "p25": 1.19,
+   "p75": 2.09,
+   "n": 5,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 0.8689,
+    "runpod": 1.74
+   }
+  },
+  {
+   "sku": "L40S",
+   "index": 0.94,
+   "p25": 0.865,
+   "p75": 1.015,
+   "n": 2,
+   "dropped": 0,
+   "sources": {
+    "runpod": 0.94
+   }
+  },
+  {
+   "sku": "A100 40GB",
+   "index": 0.8519,
+   "p25": 0.7778,
+   "p75": 0.9259,
+   "n": 2,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 0.7037,
+    "runpod": 1
+   }
+  },
+  {
+   "sku": "RTX 5090",
+   "index": 0.8339,
+   "p25": 0.5933,
+   "p75": 0.9197,
+   "n": 6,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 0.6278,
+    "runpod": 1.04
+   }
+  },
+  {
+   "sku": "RTX 4090",
+   "index": 0.5353,
+   "p25": 0.4278,
+   "p75": 0.6056,
+   "n": 7,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 0.4556,
+    "runpod": 0.615
+   }
+  },
+  {
+   "sku": "RTX A6000",
+   "index": 0.51,
+   "p25": 0.42,
+   "p75": 0.6,
+   "n": 2,
+   "dropped": 0,
+   "sources": {
+    "runpod": 0.51
+   }
+  }
+ ]
+}
