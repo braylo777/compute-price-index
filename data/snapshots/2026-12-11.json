@@ -1,0 +1,134 @@
+{
+ "observedAt": "2026-12-11T05:51:11.379Z",
+ "errors": [],
+ "quoteCount": 49,
+ "rows": [
+  {
+   "sku": "B200",
+   "index": 7.8063,
+   "p25": 7.0538,
+   "p75": 8.5588,
+   "n": 3,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 8.1276,
+    "runpod": 7.485
+   }
+  },
+  {
+   "sku": "H200",
+   "index": 4.1133,
+   "p25": 3.8961,
+   "p75": 4.6379,
+   "n": 11,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 4.5366,
+    "runpod": 3.69
+   }
+  },
+  {
+   "sku": "H100 NVL",
+   "index": 3.4259,
+   "p25": 2.89,
+   "p75": 3.5759,
+   "n": 3,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 3.9618,
+    "runpod": 2.89
+   }
+  },
+  {
+   "sku": "H100",
+   "index": 2.79,
+   "p25": 2.515,
+   "p75": 3.265,
+   "n": 4,
+   "dropped": 0,
+   "sources": {
+    "runpod": 2.79
+   }
+  },
+  {
+   "sku": "MI300X",
+   "index": 1.445,
+   "p25": 0.9725,
+   "p75": 1.9175,
+   "n": 2,
+   "dropped": 0,
+   "sources": {
+    "runpod": 1.445
+   }
+  },
+  {
+   "sku": "A100 80GB",
+   "index": 1.4116,
+   "p25": 1.19,
+   "p75": 2.09,
+   "n": 5,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 1.0831,
+    "runpod": 1.74
+   }
+  },
+  {
+   "sku": "A100 40GB",
+   "index": 1,
+   "p25": 1,
+   "p75": 1,
+   "n": 1,
+   "dropped": 0,
+   "sources": {
+    "runpod": 1
+   }
+  },
+  {
+   "sku": "L40S",
+   "index": 0.94,
+   "p25": 0.865,
+   "p75": 1.015,
+   "n": 2,
+   "dropped": 0,
+   "sources": {
+    "runpod": 0.94
+   }
+  },
+  {
+   "sku": "RTX 5090",
+   "index": 0.814,
+   "p25": 0.5476,
+   "p75": 0.6461,
+   "n": 7,
+   "dropped": 1,
+   "sources": {
+    "vast.ai": 0.588,
+    "runpod": 1.04
+   }
+  },
+  {
+   "sku": "RTX 4090",
+   "index": 0.5334,
+   "p25": 0.4248,
+   "p75": 0.4619,
+   "n": 8,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 0.4518,
+    "runpod": 0.615
+   }
+  },
+  {
+   "sku": "RTX A6000",
+   "index": 0.51,
+   "p25": 0.42,
+   "p75": 0.6,
+   "n": 2,
+   "dropped": 0,
+   "sources": {
+    "runpod": 0.51
+   }
+  }
+ ]
+}
