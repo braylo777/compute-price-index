@@ -1,0 +1,135 @@
+{
+ "observedAt": "2026-12-16T05:56:13.838Z",
+ "errors": [],
+ "quoteCount": 54,
+ "rows": [
+  {
+   "sku": "B200",
+   "index": 7.6499,
+   "p25": 7.1216,
+   "p75": 8.3432,
+   "n": 4,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 7.8148,
+    "runpod": 7.485
+   }
+  },
+  {
+   "sku": "H200",
+   "index": 4.0493,
+   "p25": 3.7619,
+   "p75": 4.6724,
+   "n": 12,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 4.4085,
+    "runpod": 3.69
+   }
+  },
+  {
+   "sku": "H100 NVL",
+   "index": 3.1328,
+   "p25": 2.89,
+   "p75": 3.2828,
+   "n": 3,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 3.3756,
+    "runpod": 2.89
+   }
+  },
+  {
+   "sku": "H100",
+   "index": 2.79,
+   "p25": 2.515,
+   "p75": 3.265,
+   "n": 4,
+   "dropped": 0,
+   "sources": {
+    "runpod": 2.79
+   }
+  },
+  {
+   "sku": "MI300X",
+   "index": 1.445,
+   "p25": 0.9725,
+   "p75": 1.9175,
+   "n": 2,
+   "dropped": 0,
+   "sources": {
+    "runpod": 1.445
+   }
+  },
+  {
+   "sku": "A100 80GB",
+   "index": 1.3045,
+   "p25": 1.19,
+   "p75": 2.09,
+   "n": 5,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 0.8689,
+    "runpod": 1.74
+   }
+  },
+  {
+   "sku": "L40S",
+   "index": 0.94,
+   "p25": 0.865,
+   "p75": 1.015,
+   "n": 2,
+   "dropped": 0,
+   "sources": {
+    "runpod": 0.94
+   }
+  },
+  {
+   "sku": "RTX 5090",
+   "index": 0.8431,
+   "p25": 0.6162,
+   "p75": 0.7708,
+   "n": 8,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 0.6461,
+    "runpod": 1.04
+   }
+  },
+  {
+   "sku": "A100 40GB",
+   "index": 0.8008,
+   "p25": 0.6014,
+   "p75": 0.7017,
+   "n": 4,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 0.6015,
+    "runpod": 1
+   }
+  },
+  {
+   "sku": "RTX 4090",
+   "index": 0.5522,
+   "p25": 0.4498,
+   "p75": 0.6196,
+   "n": 8,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 0.4893,
+    "runpod": 0.615
+   }
+  },
+  {
+   "sku": "RTX A6000",
+   "index": 0.51,
+   "p25": 0.42,
+   "p75": 0.6,
+   "n": 2,
+   "dropped": 0,
+   "sources": {
+    "runpod": 0.51
+   }
+  }
+ ]
+}
