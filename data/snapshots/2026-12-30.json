@@ -1,0 +1,136 @@
+{
+ "observedAt": "2026-12-30T19:38:39.268Z",
+ "errors": [],
+ "quoteCount": 59,
+ "rows": [
+  {
+   "sku": "B200",
+   "index": 7.4938,
+   "p25": 7.5005,
+   "p75": 7.5052,
+   "n": 9,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 7.5026,
+    "runpod": 7.485
+   }
+  },
+  {
+   "sku": "H200",
+   "index": 4.0352,
+   "p25": 3.8818,
+   "p75": 4.466,
+   "n": 10,
+   "dropped": 2,
+   "sources": {
+    "vast.ai": 4.3803,
+    "runpod": 3.69
+   }
+  },
+  {
+   "sku": "H100 NVL",
+   "index": 3.0128,
+   "p25": 2.9986,
+   "p75": 3.1497,
+   "n": 4,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 3.1356,
+    "runpod": 2.89
+   }
+  },
+  {
+   "sku": "H100",
+   "index": 2.7321,
+   "p25": 2.6742,
+   "p75": 2.89,
+   "n": 5,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 2.6742,
+    "runpod": 2.79
+   }
+  },
+  {
+   "sku": "MI300X",
+   "index": 1.445,
+   "p25": 0.9725,
+   "p75": 1.9175,
+   "n": 2,
+   "dropped": 0,
+   "sources": {
+    "runpod": 1.445
+   }
+  },
+  {
+   "sku": "A100 80GB",
+   "index": 1.3333,
+   "p25": 0.9554,
+   "p75": 1.565,
+   "n": 8,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 0.9266,
+    "runpod": 1.74
+   }
+  },
+  {
+   "sku": "L40S",
+   "index": 0.94,
+   "p25": 0.865,
+   "p75": 1.015,
+   "n": 2,
+   "dropped": 0,
+   "sources": {
+    "runpod": 0.94
+   }
+  },
+  {
+   "sku": "RTX 5090",
+   "index": 0.7875,
+   "p25": 0.5347,
+   "p75": 0.6933,
+   "n": 6,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 0.535,
+    "runpod": 1.04
+   }
+  },
+  {
+   "sku": "A100 40GB",
+   "index": 0.6878,
+   "p25": 0.5317,
+   "p75": 0.8439,
+   "n": 2,
+   "dropped": 0,
+   "sources": {
+    "vast.ai": 0.3756,
+    "runpod": 1
+   }
+  },
+  {
+   "sku": "RTX 4090",
+   "index": 0.5147,
+   "p25": 0.4136,
+   "p75": 0.4178,
+   "n": 5,
+   "dropped": 2,
+   "sources": {
+    "vast.ai": 0.4144,
+    "runpod": 0.615
+   }
+  },
+  {
+   "sku": "RTX A6000",
+   "index": 0.51,
+   "p25": 0.42,
+   "p75": 0.6,
+   "n": 2,
+   "dropped": 0,
+   "sources": {
+    "runpod": 0.51
+   }
+  }
+ ]
+}
